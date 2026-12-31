@@ -2,7 +2,7 @@
     {
         "device_id": "device123",
         "key": "key12345",
-        "expirydate": "31-12-2026",
+        "expirydate": "31-12-2027",
         "Allowoffline": true
     },
     {
@@ -14,7 +14,7 @@
     {
         "device_id": "0ee0ec831286679f",
         "key": "Pankaj g",
-        "expirydate": "31-12-2026",
+        "expirydate": "31-12-2027",
         "Allowoffline": false
     }
 ]
